@@ -91,7 +91,7 @@ it('coerces the amounts the gateway sends as strings', function (): void {
 });
 
 it('hydrates a status it does not know to null rather than failing', function (): void {
-    expect((new Transaction(wire(['status' => 'reticulating_splines'])))->status)->toBeNull();
+    expect(new Transaction(wire(['status' => 'reticulating_splines']))->status)->toBeNull();
 });
 
 it('names the field when the gateway omits one the type guarantees', function (string $field): void {
